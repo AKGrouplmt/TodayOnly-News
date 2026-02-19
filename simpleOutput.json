@@ -1,0 +1,1254 @@
+{
+"status": "ok",
+"totalResults": 446,
+"articles": [
+{
+"source": {
+"id": null,
+"name": "Android Central"
+},
+"author": "bradypsnyder@gmail.com (Brady Snyder) , Brady Snyder",
+"title": "Android is getting a new note-taking app in April 2026, and I couldn't be more excited",
+"description": "An award-winning iOS note-taking app is coming to Android this year, and it's going to replace all other notes apps for me. Here's what you need to know.",
+"url": "https://www.androidcentral.com/apps-software/android-notability-waitlist-april-2026",
+"urlToImage": "https://cdn.mos.cms.futurecdn.net/Zdi8o8aPcGmMfwSMeSNKsi-2560-80.jpg",
+"publishedAt": "2026-02-19T11:26:00Z",
+"content": "It's no secret that app developers seem to pay more attention to Apple platforms than Android or Windows. The list of iPhone-only apps that I long for on Android is short, but notable. If I had to na… [+4703 chars]"
+},
+{
+"source": {
+"id": "business-insider",
+"name": "Business Insider"
+},
+"author": "Jordan Hart",
+"title": "It's the Mac Mini's moment, thanks to the OpenClaw craze",
+"description": "Demand for Apple's higher-memory Mac Minis is spiking as OpenClaw AI drives tech enthusiasts to buy, leading to weekslong wait times.",
+"url": "https://www.businessinsider.com/apple-mac-mini-having-a-moment-openclaw-craze-2026-2",
+"urlToImage": "https://i.insider.com/69962bd2f8731049f3af5927?width=1200&format=jpeg",
+"publishedAt": "2026-02-19T10:45:02Z",
+"content": "The Mac Mini is benefiting from the OpenClaw craze.Jakub Porzycki/NurPhoto\r\n<ul><li>Mac Minis are in the spotlight as AI agents like OpenClaw drum up demand.</li><li>Tech enthusiasts are giving Mac M… [+2339 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Hipertextual"
+},
+"author": "Quelian Sanz",
+"title": "Se acabó utilizar Google Maps como siempre: si no haces esto el GPS estará limitado",
+"description": "A partir de hoy, Google Maps cambia para siempre. La gran G se ha cansado de que todo el mundo pueda acceder a uno de sus servicios estrella sin ni siquiera tener una cuenta de Google. Desde hace años, el GPS permite explotar todas las funciones a todo el mun…",
+"url": "https://hipertextual.com/tecnologia/se-acabo-utilizar-google-maps-como-siempre-si-no-haces-esto-el-gps-estara-limitado/",
+"urlToImage": "https://imgs.hipertextual.com/wp-content/uploads/2026/01/Google-MAps.jpg",
+"publishedAt": "2026-02-19T11:05:39Z",
+"content": "A partir de hoy, Google Maps cambia para siempre. La gran G se ha cansado de que todo el mundo pueda acceder a uno de sus servicios estrella sin ni siquiera tener una cuenta de Google. Desde hace año… [+2352 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Xataka.com"
+},
+"author": "Alejandro Alcolea",
+"title": "La crisis de la RAM viene genial a quienes la fabrican. Hay quien piensa que un tsunami hundirá a muchas otras",
+"description": "Mirar a la actualidad tecnológica es asomarse a un pozo de contrastes. Por un lado, el optimismo de las empresas que empujan la narrativa de un futuro apoyado por la IA mientras gastan decenas de miles de millones de dólares. Por otro, las consecuencias para …",
+"url": "https://www.xataka.com/componentes/crisis-ram-viene-genial-a-quienes-fabrican-hay-quien-piensa-que-tsunami-hundira-a-muchas-otras",
+"urlToImage": "https://i.blogs.es/1719b2/crisis-ram/840_560.jpeg",
+"publishedAt": "2026-02-19T07:00:58Z",
+"content": "Mirar a la actualidad tecnológica es asomarse a un pozo de contrastes. Por un lado, el optimismo de las empresas que empujan la narrativa de un futuro apoyado por la IA mientras gastan decenas de mil… [+4856 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Xataka.com"
+},
+"author": "Pepu Ricca",
+"title": "Vivo X300, análisis: reivindicando el derecho a tener un móvil bestial que se pueda usar con una sola mano",
+"description": "La gama alta actual parece haber firmado un pacto inquebrantable: si quieres la mejor fotografía, debes cargar con el teléfono más grande y pesado del catálogo. Vivo, que lleva años refinando su alianza con Zeiss hasta convertirse en un referente absoluto de …",
+"url": "https://www.xataka.com/analisis/vivo-x300-analisis-caracteristicas-ficha-tecnica",
+"urlToImage": "https://i.blogs.es/94d804/dsc04134/840_560.jpeg",
+"publishedAt": "2026-02-19T11:00:21Z",
+"content": "La gama alta actual parece haber firmado un pacto inquebrantable: si quieres la mejor fotografía, debes cargar con el teléfono más grande y pesado del catálogo. Vivo, que lleva años refinando su alia… [+33405 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Xataka.com"
+},
+"author": "Yúbal Fernández",
+"title": "Cómo crear canciones en Google Gemini utilizando su componente Lyria",
+"description": "Vamos a decirte cómo crear música con Gemini, la inteligencia artificial de Google. Gemini acaba de implementar dentro de su asistente de IA el modelo Lyria, que es capaz de generar canciones a partir de tus prompt de texto. Con esto, Gemini pasa a competir c…",
+"url": "https://www.xataka.com/basics/como-crear-canciones-google-gemini-utilizando-su-componente-lyria",
+"urlToImage": "https://i.blogs.es/b39036/gemini-musica/840_560.jpeg",
+"publishedAt": "2026-02-19T08:55:00Z",
+"content": "Vamos a decirte cómo crear música con Gemini, la inteligencia artificial de Google. Gemini acaba de implementar dentro de su asistente de IA el modelo Lyria, que es capaz de generar canciones a parti… [+3085 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Xataka.com"
+},
+"author": "Javier Marquez",
+"title": "La IA empieza a dividirse en torno a la publicidad: Perplexity ya ha marcado su camino por lo que cree fundamental",
+"description": "Durante años, la publicidad ha sido el combustible silencioso de buena parte de internet. Ha financiado buscadores, páginas web, aplicaciones y servicios que usamos a diario sin pagar directamente por ellos, algo que hemos asumido casi como una norma del ento…",
+"url": "https://www.xataka.com/robotica-e-ia/ia-empieza-a-dividirse-torno-a-publicidad-perplexity-ha-marcado-su-camino-que-cree-fundamental",
+"urlToImage": "https://i.blogs.es/761730/anuncios-per/840_560.png",
+"publishedAt": "2026-02-19T07:30:57Z",
+"content": "Durante años, la publicidad ha sido el combustible silencioso de buena parte de internet. Ha financiado buscadores, páginas web, aplicaciones y servicios que usamos a diario sin pagar directamente po… [+3649 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Formula 1"
+},
+"author": "John Gruber",
+"title": "One More Spitball Idea for Apple’s March 4 Media Event ‘Experience’: Immersive F1 on Vision Pro?",
+"description": "Formula 1 has announced its race start times for the 2026 season.",
+"url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2026-f1-season-confirmed.2UgPfArqH76tzlOYh21jSG",
+"urlToImage": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000000/fom-website/2025/Miscellaneous/2026%20calendar/GENERAL%20CROP%20(64).webp",
+"publishedAt": "2026-02-19T04:41:38Z",
+"content": "A reader pointed out that the 2026 Formula 1 season starts in Australia on March 8. You will recall from October that Apple TV is now the exclusive broadcast partner for F1 in the U.S. Apple is alrea… [+427 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "heise online"
+},
+"author": "Ben Schwan",
+"title": "Apple-Event: Gibt es wieder Produkte über mehrere Tage?",
+"description": "Am 4. März gibt es das nächste Apple-Event – allerdings in einem neuartigen Format. Die Frage ist nun, wann welche Produkte vorgestellt werden.",
+"url": "https://www.heise.de/news/Apple-Event-Gibt-es-wieder-Produkte-ueber-mehrere-Tage-11180953.html",
+"urlToImage": "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/5/0/3/0/0/1/5/appleex-6b7e8f2d7a5bc92b.png",
+"publishedAt": "2026-02-19T09:50:00Z",
+"content": "Die nächste Apple-Veranstaltung steht an: Für den 4. März, einen Mittwoch, hat Apple zur Special Apple Experience geladen nicht nach Cupertino, wie üblich, sondern nach New York City, London und Shan… [+2418 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "heise online"
+},
+"author": "Ben Schwan",
+"title": "Neues Einsteiger-MacBook: Erste Infos zu Farben, Preis und Chip",
+"description": "Apple soll in zwei Wochen eine neue Notebook-Baureihe vorstellen. Ein Überblick zu den Details, bei denen sich die Gerüchteküche (fast) sicher ist.",
+"url": "https://www.heise.de/news/Neues-Einsteiger-MacBook-Erste-Infos-zu-Farben-Preis-und-Chip-11182311.html",
+"urlToImage": "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/5/0/3/0/7/0/5/mbbi-35b447add5d2df35.png",
+"publishedAt": "2026-02-19T10:31:00Z",
+"content": "Schon im Sommer 2025 gab es erste ernst zu nehmende Gerüchte, dass Apple nach Jahren wieder ein besonders günstiges MacBook in Planung hat. Das Modell soll vergleichsweise einfach gestaltet sein, hie… [+2635 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "heise online"
+},
+"author": "Holger Zelder",
+"title": "heise+ | Test: Final Cut Pro, Motion & Compressor im Abo und als Kauf",
+"description": "Apples Videoschnittlösung gibt es am Mac als Direktkauf oder als Teil von Creator Studio. Wir haben uns die neue Version samt Motion und Compressor angesehen.",
+"url": "https://www.heise.de/tests/Test-Final-Cut-Pro-Motion-Compressor-im-Abo-und-als-Kauf-11178938.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"urlToImage": "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/5/0/2/9/0/0/0/acs_finalcutpro_motion_compressor_aufmacher.digital-97fcaab2282fee72.png",
+"publishedAt": "2026-02-19T06:30:00Z",
+"content": "Inhaltsverzeichnis\r\nUm das Urlaubsvideo vom iPhone zu schneiden, genügt iMovie. Profis und ambitionierte Filmer greifen zu leistungsstarken Alternativen. Neben DaVinci Resolve sowie den Abo-Lösungen … [+1417 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "heise online"
+},
+"author": "Holger Zelder",
+"title": "heise+ | Final Cut, Motion & Compressor: Das können die neuen Versionen als Abo und Kauf",
+"description": "Apples Videoschnittlösung gibt es am Mac als Direktkauf oder als Teil von Creator Studio. Wir haben uns die neue Version samt Motion und Compressor angesehen.",
+"url": "https://www.heise.de/tests/Final-Cut-Motion-Compressor-Das-koennen-die-neuen-Versionen-als-Abo-und-Kauf-11178938.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+"urlToImage": "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/5/0/2/9/0/0/0/acs_finalcutpro_motion_compressor_aufmacher.digital-97fcaab2282fee72.png",
+"publishedAt": "2026-02-19T06:30:00Z",
+"content": "Inhaltsverzeichnis\r\nUm das Urlaubsvideo vom iPhone zu schneiden, genügt iMovie. Profis und ambitionierte Filmer greifen zu leistungsstarken Alternativen. Neben DaVinci Resolve sowie den Abo-Lösungen … [+1436 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "heise online"
+},
+"author": "Josef Erl",
+"title": "Bericht: Meta plant Smartwatch und Ray-Ban Display 2 noch für dieses Jahr",
+"description": "Berichten zufolge will Meta seine zuvor gestoppte Smartwatch nun doch auf den Markt bringen und ordnet zugleich die eigene Roadmap für XR-Brillen neu.",
+"url": "https://www.heise.de/news/Bericht-Meta-plant-Smartwatch-und-Ray-Ban-Display-2-noch-fuer-dieses-Jahr-11182021.html",
+"urlToImage": "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/5/0/3/0/5/5/5/shutterstock_2065638467-e006d906bd1ce9da.jpg",
+"publishedAt": "2026-02-19T08:25:00Z",
+"content": "Nach dem Erfolg der in Zusammenarbeit mit EssilorLuxottica entstandenen Ray-Ban Smart Glasses, sucht Meta offenbar nach einem weiteren Wearable mit Platz für die hauseigene KI. Laut einem Bericht von… [+2692 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Gizmodo.jp"
+},
+"author": "小暮ひさのり",
+"title": "Mac版Google日本語入力が（やっと）Apple Siliconに対応しました",
+"description": "Image:Googleた、対応する気ないのかと思っていたぜ…。いやホント、もう初めてのAppleSiliconチップのM1が出てから幾星霜。年明けにMacを新調して、早速Google日本語入力もインストールしたのですが、いまだ動作種類が「Intel」になっていて腰を抜かしました。もうGoogle日本語入力はAppleSiliconをネイティブサポートする気はないのかな、ずっとIntelチップ用ア",
+"url": "https://www.gizmodo.jp/2026/02/google-japanese-input-for-mac-now-supports-apple-silicon.html",
+"urlToImage": "https://media.loom-app.com/gizmodo/dist/images/2026/02/19/20260219ggl0A.jpg?w=1280&h=630&f=jpg",
+"publishedAt": "2026-02-19T03:30:00Z",
+"content": "Apple SiliconM1MacGoogleIntel\r\nGoogleApple SiliconIntelApple SiliconRosetta 2\r\nRosetta 2IntelApple Silicon\r\nAAPL Ch.Apple Silicon\r\nGoogle\r\nGoogle\r\nGoogleIntelApple\r\nCPU\r\nmacOS 28Intel\r\nApple\r\nmacOS 2… [+110 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Gizmodo.jp"
+},
+"author": "そうこ",
+"title": "安価MacBook、iPhone 17e…。3月4日Apple発表会に期待すること",
+"description": "Image:9dreamstudio/Shutterstock米現地時間3月4日に開催されるApple（アップル）のスペシャルイベント。ニューヨーク・ロンドン・上海の3箇所で開催されるいつもとはちょっと違うイベントになりそうです。イベント詳細一切不明ではありますが、すでに噂は盛りだくさん。このイベントで発表が期待されるプロダクトをまとめてみました。安価MacBook招待状のカラフルなAppleロゴ",
+"url": "https://www.gizmodo.jp/2026/02/apple-might-announce-colorful-low-cost-macbook-on-march-4.html",
+"urlToImage": "https://media.loom-app.com/gizmodo/dist/images/2026/02/18/shutterstock_2651906739.jpg?w=1280&h=630&f=jpg",
+"publishedAt": "2026-02-19T00:00:00Z",
+"content": "34Apple3\r\nMacBook\r\nAppleMacBook\r\n1312.9\r\nMacMiPhoneAiPhone 16 Pro MaxA18 Pro\r\nM413MacBook Air999MacBook799599\r\nMacBook AirMacBook Pro\r\nAppleMacBook\r\nM5MacBook AirM5 Pro/ M5 Max14/ 16MacBook ProAppleX… [+105 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Gizmodo.jp"
+},
+"author": "竹田賢治",
+"title": "立体音響で音楽のOSを変える。3Dサウンドの第一人者が神戸で仕掛けた『KOBE CALLING』",
+"description": "Image:KatsuyukiSeto音響技術の発展により、DolbyAtmosやApple空間オーディオのような立体音響で音楽や映像を楽しむ機会も増えてきた昨今。各地ではイマーシブアート展が盛況を博し、映画館では4DX上映が当たり前になり、また自宅でも音響設備を整え、DIYでホームスタジオやシアタールームを構築する愛好家も増えてきました。音楽や映像を軸にしたエンターテインメントは今、「観る・聴く",
+"url": "https://www.gizmodo.jp/2026/02/seto_kobe_calling.html",
+"urlToImage": "https://media.loom-app.com/gizmodo/dist/images/2026/02/18/Screenshot_20250215_132459_Photos_01.jpg?w=1280&h=630&f=jpg",
+"publishedAt": "2026-02-19T10:30:00Z",
+"content": "Dolby AtmosApple4DXDIY\r\n3D\r\n120STAR ISLANDRED° TOKYO TOWER2363D20162020The World of Sports /\r\n64DIY20202410KOBE CALLING\r\nKOBE CALLING\r\nOS\r\n3D\r\nPhoto : Tetsuro Sato\r\n20DJPA\r\nclub JUNC\r\nOS\r\n2\r\n2005AREA… [+587 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Applesfera.com"
+},
+"author": "Alberto García",
+"title": "La nueva power bank de Belkin funciona con iPhone, pero tiene otro objetivo en mente: los Apple Watch",
+"description": "Belkin es una buena marca en cuanto a accesorios para Apple se refiere, sobre todo los que tienen que ver con la recarga de las baterías de los muchos dispositivos de los de Cupertino. Ahora, ha llegado a Amazon la nueva Belkin BoostCharge Pro, una powerbank …",
+"url": "https://www.applesfera.com/seleccion/nueva-power-bank-belkin-funciona-iphone-tiene-otro-objetivo-mente-apple-watch",
+"urlToImage": "https://i.blogs.es/b5e666/belkin-boostcharge-pro/840_560.jpeg",
+"publishedAt": "2026-02-19T11:30:12Z",
+"content": "Belkin es una buena marca en cuanto a accesorios para Apple se refiere, sobre todo los que tienen que ver con la recarga de las baterías de los muchos dispositivos de los de Cupertino. Ahora, ha lleg… [+3236 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Applesfera.com"
+},
+"author": "Guille Lomener",
+"title": "Ya venden fundas del iPhone 17e en internet: confirman una buena y una mala noticia",
+"description": "Amazon no sabe guardar secretos. O más bien, los fabricantes de fundas tampoco. Hoy, 19 de febrero, mientras los rumores sitúan una posible presentación del iPhone 17e en el horizonte inmediato, ya puedes comprar en Amazon una funda diseñada para un teléfono …",
+"url": "https://www.applesfera.com/iphone/venden-fundas-iphone-17e-internet-confirman-buena-mala-noticia",
+"urlToImage": "https://i.blogs.es/2722b6/iphone-16e/840_560.jpeg",
+"publishedAt": "2026-02-19T11:38:25Z",
+"content": "Amazon no sabe guardar secretos. O más bien, los fabricantes de fundas tampoco. Hoy, 19 de febrero, mientras los rumores sitúan una posible presentación del iPhone 17e en el horizonte inmediato, ya p… [+3443 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Applesfera.com"
+},
+"author": "Guille Lomener",
+"title": "El MacBook se cansó de ser \"serio\": una filtración confirma el regreso de los colores más rebeldes a Apple y con un precio nunca visto",
+"description": "Durante años, comprar un MacBook ha sido una decisión cromática con escaso margen de maniobra: plata, gris espacial, medianoche y recientemente un azul cielo. Colores serios para ordenadores serios. Pero una filtración apunta a que Apple está a punto de rompe…",
+"url": "https://www.applesfera.com/rumores/macbook-se-canso-ser-serio-filtracion-confirma-regreso-colores-rebeldes-a-apple-precio-nunca-visto",
+"urlToImage": "https://i.blogs.es/184ee5/colores-macbook/840_560.jpeg",
+"publishedAt": "2026-02-19T09:31:34Z",
+"content": "Durante años, comprar un MacBook ha sido una decisión cromática con escaso margen de maniobra: plata, gris espacial, medianoche y recientemente un azul cielo. Colores serios para ordenadores serios. … [+3753 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Applesfera.com"
+},
+"author": "Álvaro García M.",
+"title": "ChatGPT, Gemini y Claude estarán también en el coche con CarPlay. Yo ya tengo un truco para no necesitar sus apps",
+"description": "Usar una IA conversacional (por voz) en el coche puede tener mucho sentido. Y no lo digo por decir, es que llevo un año recurriendo a ellas a través de CarPlay, aunque de forma \"extraoficial\", ya que no estaban disponibles en este sistema... Hasta ahora. En l…",
+"url": "https://www.applesfera.com/ios/chatgpt-gemini-claude-estaran-tambien-coche-carplay-yo-tengo-truco-para-no-necesitar-sus-apps",
+"urlToImage": "https://i.blogs.es/6f4a71/carplay/840_560.jpeg",
+"publishedAt": "2026-02-19T08:00:49Z",
+"content": "Usar una IA conversacional (por voz) en el coche puede tener mucho sentido. Y no lo digo por decir, es que llevo un año recurriendo a ellas a través de CarPlay, aunque de forma \"extraoficial\", ya que… [+4584 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Applesfera.com"
+},
+"author": "Álvaro García M.",
+"title": "Cinco razones por las que utilizar un pendrive en el iPhone sigue siendo útil en pleno 2026",
+"description": "A través de la app Archivos, podemos gestionar cualquier disco externo o pendrive que conectemos al iPhone. Y aunque quizás no parezca tan cómodo y útil como en un ordenador, lo cierto es que puede ser interesante en determinados tipos de usos. Desde transfer…",
+"url": "https://www.applesfera.com/trucos/cinco-razones-que-utilizar-pendrive-iphone-sigue-siendo-util-pleno-2026",
+"urlToImage": "https://i.blogs.es/7cee49/pendrive-iphone/840_560.jpeg",
+"publishedAt": "2026-02-19T10:30:12Z",
+"content": "A través de la app Archivos, podemos gestionar cualquier disco externo o pendrive que conectemos al iPhone. Y aunque quizás no parezca tan cómodo y útil como en un ordenador, lo cierto es que puede s… [+4576 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Golem.de"
+},
+"author": "Mario Petzold",
+"title": "Updates für betagte Smartphones: Das iPhone 5s ist gut gealtert",
+"description": "Apple hat gerade Updates verteilt, auch für das betagte iPhone 5s. Im Test zeigt es sich tatsächlich als brauchbar - für eine kleine Zielgruppe. Ein Praxistest von Mario Petzold (Apple, iPhone)",
+"url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fupdates-fuer-betagte-smartphones-das-iphone-5s-ist-gut-gealtert-2602-205354.html&referer=https%3A%2F%2Ft.co%2Fc7ef901f42",
+"urlToImage": null,
+"publishedAt": "2026-02-19T09:20:02Z",
+"content": "Besuchen Sie Golem.de wie gewohnt mit Werbung und Tracking,\r\n indem Sie der Nutzung aller Cookies zustimmen.\r\n Details zum Tracking finden Sie im Privacy Center.\r\nSkript wurde nicht geladen. Informat… [+607 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Android Authority"
+},
+"author": "Rita El Khoury",
+"title": "5 secret Android 17 features I’m looking forward to, and one I really don’t want",
+"description": "Dozens of secret features are still under development for Android 17, some of which promise to be excellent, and one that will be very controversial.",
+"url": "https://www.androidauthority.com/5-android-features-looking-forward-to-one-really-dont-want-3642011/",
+"urlToImage": "https://www.androidauthority.com/wp-content/uploads/2026/02/android-17-logo-hero-1-scaled.jpg",
+"publishedAt": "2026-02-19T11:30:48Z",
+"content": "The first Android 17 beta has been out for a few days now, but youd be hard-pressed to find any significant changes over the previous Android 16 QPR3 beta or even the stable release of Android 16 QPR… [+9725 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Android Authority"
+},
+"author": "Robert Triggs",
+"title": "I’m not disappointed with the Pixel 10’s Tensor G4 processor, but I’m not happy either",
+"description": "Google has stuck with last year's Tensor G4 processor for its new budget Pixel 10a smartphone. Here's why it's both a good and a bad move.",
+"url": "https://www.androidauthority.com/pixel-10a-tensor-g4-specs-3638348/",
+"urlToImage": "https://www.androidauthority.com/wp-content/uploads/2026/02/Google-Pixel-10a-all-colors-2-scaled.jpg",
+"publishedAt": "2026-02-19T09:00:42Z",
+"content": "So the rumors were true: the new affordable Google Pixel 10a ships with the companys in-house Tensor G4 processor. Thats the same chip that powered last years Pixel 9 flagships and the budget-oriente… [+6360 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "BGR"
+},
+"author": "staff@bgr.com (Chris Smith)",
+"title": "China's Cool New Earbuds Have Swayed Even The Biggest Audiophiles",
+"description": "The latest OpenDots One earbuds from this highly-regarded audio company out of China has even the biggest audiophiles convinced on the technology being used.",
+"url": "https://www.bgr.com/2102159/chinese-air-conduction-headphones-shokz-opendots-audiophiles/",
+"urlToImage": "https://www.bgr.com/img/gallery/chinas-cool-new-earbuds-have-swayed-even-the-biggest-audiophiles/l-intro-1771250579.jpg",
+"publishedAt": "2026-02-19T00:17:00Z",
+"content": "We may receive a commission on purchases made from links.\r\nYou don't have to be a runner, biker, or swimmer to recognize that Shokz is considered one of the best headphones brands according to athlet… [+1555 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Espinof.com"
+},
+"author": "Albertini",
+"title": "La nueva serie de Elisabeth Moss tras el final de 'El cuento de la criada' ya tiene tráiler. Un thriller sobre culpa y venganza con Kerry Washington y la creadora de 'Physical'",
+"description": "{\"videoId\":\"xa0d1dk\",\"autoplay\":true,\"title\":\"Mujeres imperfectas - Trailer de la serie de Apple TV\",\"tag\":\"\",\"duration\":\"142\"}\n \r\n\n\r\n\n Hace casi un año nos despedimos de su June de 'El cuento de la criada' y ahora volveremos a ver a Elisabeth Moss en su nuev…",
+"url": "https://www.espinof.com/trailers/nueva-serie-elisabeth-moss-final-cuento-criada-tiene-trailer-thriller-culpa-venganza-kerry-washington-creadora-physical",
+"urlToImage": "https://i.blogs.es/94d43e/x720/840_560.jpeg",
+"publishedAt": "2026-02-19T10:00:20Z",
+"content": "Hace casi un año nos despedimos de su June de 'El cuento de la criada' y ahora volveremos a ver a Elisabeth Moss en su nuevo trabajo televisivo en una historia de culpa, venganza, amor y traición que… [+1185 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Habr.com"
+},
+"author": "Holofox",
+"title": "Как сделать GitLab CI/CD вашим лучшим другом для сборки и доставки Flutter приложений. Часть 3",
+"description": "Flutter & GitLab CI/CD. Доставка мобильного приложения в Significa, TestFlight и Google PlayПривет! Меня зовут Данил Абдрафиков, я мобильный разработчик в компании TAGES. После успешной настройки сборки и подписания Flutter-приложений во второй части, остался…",
+"url": "https://habr.com/ru/articles/996924/#post-content-body",
+"urlToImage": "https://habrastorage.org/getpro/habr/upload_files/fa8/eb2/23b/fa8eb223b8c9b1e84ca9942f8a03001d.jpg",
+"publishedAt": "2026-02-19T08:01:05Z",
+"content": "Flutter &amp; GitLab CI/CD. Significa, TestFlight Google Play\r\n! , TAGES. Flutter- , , .\r\n , Google Play, TestFlightSignifica, . , GitLab CI/CD , , .\r\n«» , App StoreGoogle Play. , , : . , , , .\r\n , :… [+10941 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "/FILM"
+},
+"author": "staff@slashfilm.com (Pauli Poisuo)",
+"title": "Where Apple TV's Monarch: Legacy Of Monsters Season 2 Fits In The Godzilla Timeline",
+"description": "Monarch: Legacy of Monsters hops around the MonsterVerse's timeline, but here's where season 2 of Apple TV's Godzilla (and Kong) show takes place.",
+"url": "https://www.slashfilm.com/2104563/apple-tv-monarch-legacy-of-monsters-season-2-godzilla-timeline/",
+"urlToImage": "https://www.slashfilm.com/img/gallery/where-apple-tvs-monarch-legacy-of-monsters-season-2-fits-in-the-godzilla-timeline/l-intro-1771441737.jpg",
+"publishedAt": "2026-02-19T01:00:00Z",
+"content": "The MonsterVerse timeline is simultaneously both incredibly easy to follow and somewhat convoluted. While there are no alternate timelines or other time-bending weirdnesses involved, the way some of … [+1086 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "MacRumors"
+},
+"author": "Tim Hardwick",
+"title": "Could Apple Demo Immersive F1 on Vision Pro at Its March 4 Event?",
+"description": "Apple's upcoming March 4 media event could include a demo of immersive Formula 1 content on Apple Vision Pro, Daring Fireball's John Gruber has suggested.\n\n\n\n\n\nThe timing appears to be what's sparked the idea. The 2026 F1 season kicks off in Australia on Marc…",
+"url": "https://www.macrumors.com/2026/02/19/apple-immersive-f1-vision-pro-march-event/",
+"urlToImage": "https://images.macrumors.com/t/i45pIv3J9hVw5S1yOfw1UeoER88=/1888x/article-new/2026/02/Apple-Announces-Special-Event-in-New-York-Feature-1.jpg",
+"publishedAt": "2026-02-19T11:26:01Z",
+"content": "Apple's upcoming March 4 media event could include a demo of immersive Formula 1 content on Apple Vision Pro, Daring Fireball's John Gruber has suggested.\r\nThe timing appears to be what's sparked the… [+1657 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Les Numériques"
+},
+"author": "Marie Ciolfi",
+"title": "Actualité : Les Étoiles des Numériques : découvrez tous les lauréats 2025-2026",
+"description": "L’heure du bilan a sonné pour la rédaction des Numériques. Après des mois de tests intensifs, nos experts ont tranché pour élire les produits les plus marquants de l’année 2025. Entre performances, innovations, rupture technologique ou coup de coeur, voici le…",
+"url": "https://www.lesnumeriques.com/societe-numerique/les-etoiles-des-numeriques-decouvrez-tous-les-laureats-2025-2026-n251672.html",
+"urlToImage": "https://cdn.lesnumeriques.com/optim/assets/front/img/default/placeholder__1200_678.jpg",
+"publishedAt": "2026-02-19T11:00:00Z",
+"content": "Plus qu'une simple remise de prix, les Étoiles des Numériques célèbrent le sommet de la tech. Ce palmarès est le fruit d'un processus rigoureux visant à isoler les produits les plus performants passé… [+7987 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Les Numériques"
+},
+"author": "L'équipe Services",
+"title": "Dossier : Free 110 Go ou RED 100 Go : quel est le meilleur forfait 5G à moins de 9 € ?",
+"description": "À la recherche d’un forfait 5G pas cher ? Pour moins de 9 € par mois, vous pouvez actuellement profiter d’un forfait 110 Go chez Free et 100 Go chez RED by SFR. Lequel offre le meilleur rapport qualité-prix ? Ce comparatif vous aide à y voir plus clair.",
+"url": "https://www.lesnumeriques.com/forfait-mobile/free-110-go-ou-red-100-go-quel-est-le-meilleur-forfait-5g-a-moins-de-9-a251627.html",
+"urlToImage": "https://cdn.lesnumeriques.com/optim/article/25/251627/a3102ebb-free-110-go-ou-red-100-go-quel-est-le-meilleur-forfait-5g-a-moins-de-9__1200_678__overflow.jpg",
+"publishedAt": "2026-02-19T11:30:00Z",
+"content": "Ce mois de février 2026 vous offre de multiples opportunités pour souscrire un forfait 5G à petit prix. Chez Free Mobile, par exemple, il est possible daccéder à un forfait 110 Go pour seulement 8,99… [+3737 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Caschys Blog"
+},
+"author": "caschy",
+"title": "iOS 26.4: CarPlay unterstützt sprachbasierte KI-Apps",
+"description": "Apple hat mit der ersten Beta von iOS 26.4 eine Neuerung eingeführt. Es geht um die Integration von KI-Diensten wie ChatGPT oder Google Gemini in CarPlay. Da das System aus Sicherheitsgründen und wegen der Designvorgaben strikt reglementiert ist, war die...Zu…",
+"url": "https://stadt-bremerhaven.de/ios-26-4-carplay-unterstuetzt-sprachbasierte-ki-apps/",
+"urlToImage": "https://stadt-bremerhaven.de/wp-content/uploads/2024/04/Apple-Carplay-next-gen.jpg",
+"publishedAt": "2026-02-19T06:30:26Z",
+"content": "Apple hat mit der ersten Beta von iOS 26.4 eine Neuerung eingeführt. Es geht um die Integration von KI-Diensten wie ChatGPT oder Google Gemini in CarPlay. Da das System aus Sicherheitsgründen und weg… [+1401 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Caschys Blog"
+},
+"author": "Olli",
+"title": "Meta plant neue Smartwatch",
+"description": "Meta will es offenbar noch einmal wissen. Laut einem Bericht von The Information plant das Unternehmen für später in diesem Jahr eine neue Smartwatch mit Gesundheits-Tracking und KI-Features. Intern soll das Projekt unter dem Codenamen Malibu 2 laufen. Intere…",
+"url": "https://stadt-bremerhaven.de/meta-plant-neue-smartwatch/",
+"urlToImage": "https://stadt-bremerhaven.de/wp-content/uploads/2025/09/meta-logo-2.jpg",
+"publishedAt": "2026-02-19T06:00:18Z",
+"content": "Meta will es offenbar noch einmal wissen. Laut einem Bericht von The Information plant das Unternehmen für später in diesem Jahr eine neue Smartwatch mit Gesundheits-Tracking und KI-Features. Intern … [+1120 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Caschys Blog"
+},
+"author": "caschy",
+"title": "Itsyhome: Home Assistant für die macOS-Menüleiste",
+"description": "Home-Assistant-Nutzer mit einem Mac im Fuhrpark haben eine neue Option zur Steuerung ihrer Komponenten. Der Entwickler Nick Ustinov hat seiner App Itsyhome kürzlich die Unterstützung für die beliebte Open-Source-Plattform spendiert. Das kleine Tool nistet sic…",
+"url": "https://stadt-bremerhaven.de/itsyhome-home-assistant-fuer-die-macos-menueleiste/",
+"urlToImage": "https://stadt-bremerhaven.de/wp-content/uploads/2026/02/SCR-20260219-jxgq.jpg",
+"publishedAt": "2026-02-19T11:00:07Z",
+"content": "Home-Assistant-Nutzer mit einem Mac im Fuhrpark haben eine neue Option zur Steuerung ihrer Komponenten. Der Entwickler Nick Ustinov hat seiner App Itsyhome kürzlich die Unterstützung für die beliebte… [+1930 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Frandroid"
+},
+"author": "Corentin Béchade",
+"title": "Après les lunettes Ray-Ban, Meta plancherait sur une montre connectée boostée à l’IA",
+"description": "La course aux wearables n’est pas finie. Si Apple veut concurrencer Meta dans le monde des lunettes connectées, la firme de Mark Zuckerberg compte bien faire de même dans celui des smartwatch.",
+"url": "https://www.frandroid.com/produits-android/accessoires-objets-connectes/montres-connectees-2/2982373_apres-les-lunettes-ray-ban-meta-plancherait-sur-une-montre-connectee-boostee-a-lia",
+"urlToImage": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2025/01/meta-bracelet.jpg?resize=1600,900&key=b0352ee2&watermark",
+"publishedAt": "2026-02-19T06:29:01Z",
+"content": "La course aux wearables n’est pas finie. Si Apple veut concurrencer Meta dans le monde des lunettes connectées, la firme de Mark Zuckerberg compte bien faire de même dans celui des smartwatch.\r\nLe br… [+2591 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Frandroid"
+},
+"author": "Cassim Montilla",
+"title": "L’alternative européenne à PayPal, Apple Pay et Google Pay arrive : voici les commerçants qui l’accepteront en 2026",
+"description": "Le service Wero est né comme un système de transfert d'argent entre particuliers, façon Lydia et Paylib. Mais l'ambition de ce projet européen va bien plus loin : s'attaquer au paiement en boutique et sur Internet. Plusieurs grandes enseignes ont déjà annoncé…",
+"url": "https://www.frandroid.com/services/banque-en-ligne/2982421_lalternative-europeenne-a-paypal-apple-pay-et-google-pay-arrive-voici-les-commercants-qui-laccepteront-en-2026",
+"urlToImage": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2026/02/wero-payment.jpg?resize=1600,900&key=3d8fef3b&watermark",
+"publishedAt": "2026-02-19T08:28:19Z",
+"content": "Le service Wero est né comme un système de transfert d’argent entre particuliers, façon Lydia et Paylib. Mais l’ambition de ce projet européen va bien plus loin : s’attaquer au paiement en boutique e… [+2354 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Frandroid"
+},
+"author": "Benjamin Barois",
+"title": "iPhone Air : quand le smartphone le plus fin d’Apple affine aussi son prix de façon drastique",
+"description": "L'iPhone Air est un smartphone ultrafin et léger que vous retrouvez à un super prix aujourd'hui grâce à un code promo : 887 euros au lieu de 1 229 euros.",
+"url": "https://www.frandroid.com/bons-plans/2922359_iphone-air-quand-le-smartphone-le-plus-fin-dapple-affine-aussi-son-prix-de-facon-drastique",
+"urlToImage": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2025/10/photo-2-1.jpg?resize=1600,900&key=6364f15c&watermark",
+"publishedAt": "2026-02-19T09:48:00Z",
+"content": "L’iPhone Air est un smartphone ultrafin et léger que vous retrouvez à un super prix aujourd’hui grâce à un code promo : 887 euros au lieu de 1 229 euros.\r\niPhone Air // Source : Frandroid\r\nL’iPhone A… [+3040 chars]"
+},
+{
+"source": {
+"id": "lenta",
+"name": "Lenta"
+},
+"author": "Андрей Ставицкий",
+"title": "Пользователи iPhone 17 Pro Max начали избавляться от смартфона",
+"description": "Самый дорогой iPhone неожиданно стал самым перепродаваемым смартфоном. Об этом сообщает издание MacRumors",
+"url": "https://lenta.ru/news/2026/02/19/17promax-tradein/",
+"urlToImage": "https://icdn.lenta.ru/images/2026/02/19/10/20260219101502791/share_a1af235e9cd11153a77ec1d4deecbfd0.jpg",
+"publishedAt": "2026-02-19T08:36:02Z",
+"content": "iPhone . MacRumors.\r\n SellCell. , iPhone 17 Pro Max Apple . , .\r\n 17 Pro Max 5,1 , 11,5 . , . SellCell , , « ».\r\n, , iPhone 17 Pro Max . 25 . 86 , SellCell, .\r\n , . , iPhone 17 Pro Max iPhone 15 Pro … [+66 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Ifanr.com"
+},
+"author": "马扶摇",
+"title": "苹果春季发布会前瞻：新 iPhone 三千块，新 MacBook 也是三千块？",
+"description": "买新不买旧。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。\n爱范儿 |\n原文链接 ·\n查看评论 ·\n新浪微博",
+"url": "https://www.ifanr.com/1655385",
+"urlToImage": "https://s3.ifanr.com/wp-content/uploads/2026/02/wx-banner-8.jpeg",
+"publishedAt": "2026-02-19T10:00:30Z",
+"content": "3 4 10 2026 \r\n+ \r\n 2026 \r\n<ul><li>iPhone 17e</li><li> A18 MacBook</li><li>M5 Pro/Max MacBook Pro</li><li> iPad Air iPad</li><li> Studio DisplayApple TV HomePod mini</li></ul> iPhone 17e A18 MacBook\r\n… [+1307 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Boredpanda.com"
+},
+"author": "Karina Babenok",
+"title": "Disturbing Criminal History Of Roberta Esposito’s Son Revealed After Fatal Attack at Hockey Game",
+"description": "“G*n everyone down that isn’t white,” the racist son wrote in his notebook long before his armed trans mom went on a violent spree at a high school hockey game.",
+"url": "https://www.boredpanda.com/roberta-dorgan-esposito-son-disturbing-criminal-history/",
+"urlToImage": "https://static.boredpanda.com/blog/wp-content/uploads/2026/02/fb_image_6996b52130e52.png",
+"publishedAt": "2026-02-19T09:17:42Z",
+"content": "Long before transgender mom Roberta Esposito opened fire during a high school hockey game in Rhode Island, a disturbing pattern of violence already seemed to have existed in the Dorgan family.\r\nRober… [+9432 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Eurogamer.net"
+},
+"author": "Dom Peppiatt",
+"title": "Those Monster Hunter Wilds on Switch 2 rumours refuse to go away, new datamined evidence adds fuel to the fire",
+"description": "Do you have a sense of deja vu? Because dataminers believe they've discovered more evidence that Monster Hunter Wilds could be coming to Nintendo Switch 2 - a sentence we've already typed out here at Eurogamer in the year 2026. Read more",
+"url": "https://www.eurogamer.net/those-monster-hunter-wilds-on-switch-2-rumours-refuse-to-go-away-new-datamined-evidence-adds-fuel-to-the-fire",
+"urlToImage": "https://assetsio.gnwcdn.com/mhw-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+"publishedAt": "2026-02-19T10:23:32Z",
+"content": "Do you have a sense of deja vu? Because dataminers believe they've discovered more evidence that Monster Hunter Wilds could be coming to Nintendo Switch 2 - a sentence we've already typed out here at… [+2436 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Osxdaily.com"
+},
+"author": "Ali Khan",
+"title": "4 Tips for Helping Fix iOS 26 Keyboard Complaints & Issues",
+"description": "A fair number of iPhone users are complaining of problems with the keyboard in iOS 26. From typing lag, slow responsiveness, sluggish typing, incorrect characters, weird typos, entire words being corrected to the wrong word, aggressive autocorrect and autocor…",
+"url": "https://osxdaily.com/2026/02/19/4-tips-for-helping-fix-ios-26-keyboard-complaints-issues/",
+"urlToImage": "https://cdn.osxdaily.com/wp-content/uploads/2026/02/ios-26-keyboard-issues.jpg",
+"publishedAt": "2026-02-19T08:47:38Z",
+"content": "A fair number of iPhone users are complaining of problems with the keyboard in iOS 26. From typing lag, slow responsiveness, sluggish typing, incorrect characters, weird typos, entire words being cor… [+3382 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Raspberrypi.org"
+},
+"author": "Bobby Whyte",
+"title": "The challenges of measuring AI literacy",
+"description": "Measuring student understanding in computing education is not an easy task. As AI literacy becomes an important pillar in computing education, defining and accurately measuring students’ understanding of concepts and their skills is an even greater challenge.…",
+"url": "https://www.raspberrypi.org/blog/the-challenges-of-measuring-ai-literacy/",
+"urlToImage": "https://www.raspberrypi.org/app/uploads/2020/11/BARROWHILL_CC4576IT031319-500x324.jpg",
+"publishedAt": "2026-02-19T10:55:04Z",
+"content": "Measuring student understanding in computing education is not an easy task. As AI literacy becomes an important pillar in computing education, defining and accurately measuring students understanding… [+6587 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Impress.co.jp"
+},
+"author": "小板橋 望実",
+"title": "QTモバイル、「iPhone17 Pro 256GB」と「iPhone14 128GB」の未使用中古品を発売",
+"description": "QTnetは、MVNOサービス「QTモバイル」で、Appleの「iPhone17 Pro 256GB」と「iPhone14 128GB」の未使用中古品を発売した。",
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2087267.html",
+"urlToImage": "https://k-tai.watch.impress.co.jp/img/ktw/list/2087/267/1.png",
+"publishedAt": "2026-02-19T05:56:09Z",
+"content": "QTnetMVNOQTAppleiPhone17 Pro 256GBiPhone14 128GB \r\n iPhone17 Pro 256GB199320241210028140 \r\n iPhone14 128GB9680036440022640"
+},
+{
+"source": {
+"id": null,
+"name": "DIE WELT"
+},
+"author": "Steven Jörgensen",
+"title": "Nach 23 Jahren verliert Sport1 die Darts-WM",
+"description": "Die Darts-WM 2027 wird die vorerst letzte sein, die von Sport1 übertragen wird. Erstmals seit Beginn der Übertragungen im Free-TV 2004 wechseln die Pfeile im deutschen Free-TV ihre Heimat. Dennoch wird bei Sport1 weiter Darts zu sehen sein.",
+"url": "https://www.welt.de/sport/darts/article6995e314465c8ddf9405ea70/tv-rechte-nach-23-jahren-verliert-sport1-die-darts-wm.html",
+"urlToImage": "https://images.welt.de/6995e314465c8ddf9405ea70/84638916771640c30f5ff7196cf93a85-master/ci16x9-w1200/darts-wm-team-jpg",
+"publishedAt": "2026-02-19T08:00:34Z",
+"content": "Darts läuft in Zukunft gleich bei zwei Free-TV-Sendern. Nachdem seit Mittwoch feststeht, dass sich DAZN das Gesamtpaket an allen Turnieren der Professional Darts Corporation (PDC) gesichert hat, gibt… [+1902 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "DIE WELT"
+},
+"author": "WELT",
+"title": "Trauer um den Vater des berühmten „Danish Dynamite“",
+"description": "Als Trainer des dänischen Nationalteams war der frühere Bundesliga-Profi Sepp Piontek Kult. Er gilt als Vater des berühmten „Danish Dynamite“ – mutigen Offensiv-Fußball. Nun ist Piontek im Alter von 85 Jahren gestorben.",
+"url": "https://www.welt.de/sport/fussball/article6996eb8cbbc0d13fd82fd80e/sepp-piontek-trauer-um-den-vater-des-beruehmten-danish-dynamite.html",
+"urlToImage": "https://images.welt.de/6996eb8cbbc0d13fd82fd80e/e2b94a9985734c8fc5925ad72f1e2fe2/ci16x9-w1200/517760150-jpg",
+"publishedAt": "2026-02-19T11:40:46Z",
+"content": "Als Trainer des dänischen Nationalteams war der frühere Bundesliga-Profi Sepp Piontek Kult. Er gilt als Vater des berühmten Danish Dynamite mutigen Offensiv-Fußball. Nun ist Piontek im Alter von 85 J… [+2144 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "DIE WELT"
+},
+"author": "WELT",
+"title": "AfD erreicht 37 Prozent in Mecklenburg-Vorpommern – SPD und Linke verlieren Mehrheit",
+"description": "Laut einer neuen Umfrage erreicht die AfD in Mecklenburg-Vorpommern im Jahr der Landtagswahl ein neues Umfragehoch. Ein CDU-Landesregierungschef warnt eindringlich, Macht in die Hände von „Extremisten“ zu geben.",
+"url": "https://www.welt.de/politik/article69964748fc148b255d14f5a7/mecklenburg-vorpommern-afd-erreicht-37-prozent-spd-und-linke-verlieren-mehrheit.html",
+"urlToImage": "https://images.welt.de/69964748fc148b255d14f5a7/9fbdde594668473fc4ab4d0379b4cb1e-master/ci16x9-w1200/dpa-com-20090101-260213-935-1150567-jpg",
+"publishedAt": "2026-02-19T00:43:02Z",
+"content": "Laut einer neuen Umfrage erreicht die AfD in Mecklenburg-Vorpommern im Jahr der Landtagswahl ein neues Umfragehoch. Ein CDU-Landesregierungschef warnt eindringlich, Macht in die Hände von Extremisten… [+3904 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "DIE WELT"
+},
+"author": "Anna-Lena Malter",
+"title": "„Wir dürfen diesen Leuten doch nicht unsere Ängste schenken. Mein Gott!“, sagt Gauck über die AfD",
+"description": "Bei Maischberger sprach Joachim Gauck über Trump, Rubio auf der Münchner Sicherheitskonferenz und den Umgang mit der AfD. Den US-Präsidenten nannte Gauck „unamerikanisch“, auch gegenüber der als rechtsextrem eingestuften Partei fand er deutliche Worte – und b…",
+"url": "https://www.welt.de/politik/deutschland/article699667a64a95124d25565a2b/maischberger-wir-duerfen-diesen-leuten-doch-nicht-unsere-aengste-schenken-mein-gott-sagt-gauck-ueber-die-afd.html",
+"urlToImage": "https://images.welt.de/699667a64a95124d25565a2b/0eade39c16d51dd34d0fdb8a8df7b2c4/ci16x9-w1200/maischberger923-076-jpg",
+"publishedAt": "2026-02-19T02:47:17Z",
+"content": "Bei Maischberger sprach Joachim Gauck über Trump, Rubio auf der Münchner Sicherheitskonferenz und den Umgang mit der AfD. Den US-Präsidenten nannte Gauck unamerikanisch, auch gegenüber der als rechts… [+6142 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "DIE WELT"
+},
+"author": "Jens Ulrich Eckhard",
+"title": "Wie man Kindern nicht hilft, aber Erwachsenen schadet",
+"description": "Kommt ein Social-Media-Verbot für Kinder? Kanzler und Koalition bewegen sich mit Riesenschritten in diese Richtung. Tatsächlich ist der Impuls, Kinder schützen zu wollen, ehrenwert. Doch der autoritäre Reflex ist hilflos. Und im Detail gefährlich.",
+"url": "https://www.welt.de/kultur/article6995bb84465c8ddf9405e65c/social-media-verbot-wie-man-kindern-nicht-hilft-aber-erwachsenen-schadet.html",
+"urlToImage": "https://images.welt.de/6995bb84465c8ddf9405e65c/1c4b4fd7c612d7ffc028603de6535c6b/ci16x9-w1200/576344666-jpg",
+"publishedAt": "2026-02-19T10:50:06Z",
+"content": "Kommt ein Social-Media-Verbot für Kinder? Kanzler und Koalition bewegen sich mit Riesenschritten in diese Richtung. Tatsächlich ist der Impuls, Kinder schützen zu wollen, ehrenwert. Doch der autoritä… [+7340 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Techbang.com"
+},
+"author": "Shaoyun",
+"title": "iCloud+超實用功能！iPhone「隱藏我的電子郵件」設定教學，告別垃圾信騷擾",
+"description": "有時候遇到一些網站或活動報名需填寫Email才能繼續使用，如果不想用慣用的Email信箱，不妨善用Apple自iOS 15開始推出的「隱藏我的電子郵件」功能，它能隨機生成一組亂數信箱，保障個人隱私。有時候遇到一些網站、討論區、線上購物或活動報名，要求一定要輸入Email才能繼續使用，為了避免真實信箱暴露，如果不想填寫自己常用的Email信箱，不妨善用Apple自iOS 15開始推出的「隱藏我的電子郵件」功能，它能隨機生成一組亂數信箱，也就是拋棄式Email，再自動將郵件轉寄到你的主要信箱，好處是這些地址可隨時停用…",
+"url": "https://www.techbang.com/posts/125551-iphone-hide-email-disposable-address",
+"urlToImage": "https://cdn2.techbang.com/system/excerpt_images/125551/original/e19a355948c5fa80218fc253003f9dfe.jpg?1758288268",
+"publishedAt": "2026-02-19T05:30:00Z",
+"content": "EmailEmailAppleiOS 15EmailiCloud+5GB\r\n 1iPhoneAppApple ID\r\n2iCloud\r\n3\r\n4\r\n5\r\n \r\n 6\r\n7Email\r\n8\r\n9\r\n10\r\n11Email\r\n12"
+},
+{
+"source": {
+"id": null,
+"name": "Digiday"
+},
+"author": "Sara Guaglione",
+"title": "Media Briefing: Publishers explore selling AI visibility know-how to brands",
+"description": "Publishers are seeing an opportunity to sell their AI citation playbooks as a product to brand clients, to monetize their GEO insights.",
+"url": "http://digiday.com/media/media-briefing-publishers-explore-selling-ai-visibility-know-how-to-brands/",
+"urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2025/08/ai-privacy-digiday.jpg",
+"publishedAt": "2026-02-19T05:01:00Z",
+"content": "This Media Briefing covers the latest in media trends for Digiday+ members and is distributed over email every Thursday at 10 a.m. ET. More from the series →This week’s Media Briefing will look at ho… [+8435 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Digiday"
+},
+"author": "Sam Bradley",
+"title": "How the MLS plans to convert World Cup interest into lasting soccer fandom",
+"description": "Alongside advertisers and publishers, the league hopes to use a rare opportunity to promote soccer in the U.S.",
+"url": "http://digiday.com/marketing/how-the-mls-plans-to-convert-world-cup-interest-into-lasting-soccer-fandom/",
+"urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2026/02/mls-fans-digiday.jpg",
+"publishedAt": "2026-02-19T05:01:00Z",
+"content": "This summers soccer World Cup tournament will provide a rare opportunity for major advertisers looking to engage sports audiences over a month-long festival of footwork, free kicks and the occasional… [+6659 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Ghacks Technology News"
+},
+"author": "Arthur Kay",
+"title": "iOS 26.4 Brings ChatGPT, Claude, and Gemini Support to CarPlay",
+"description": "Apple is adding support for third-party AI assistants in CarPlay starting with iOS 26.\nThank you for being a Ghacks reader. The post iOS 26.4 Brings ChatGPT, Claude, and Gemini Support to CarPlay appeared first on gHacks.",
+"url": "https://www.ghacks.net/2026/02/19/ios-26-4-brings-chatgpt-claude-and-gemini-support-to-carplay/",
+"urlToImage": "https://www.ghacks.net/wp-content/uploads/2026/02/gHacks-articles-72.png",
+"publishedAt": "2026-02-19T09:07:48Z",
+"content": "Apple is adding support for third-party AI assistants in CarPlay starting with iOS 26.4, allowing apps like ChatGPT, Claude, and Gemini to run directly in the car.\r\nThe change was found in Apple’s up… [+2441 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Coliss.com"
+},
+"author": "コリス🥦",
+"title": "ブックマークしておくと便利！ さまざまなデバイスのスクリーンサイズ・解像度・ピクセル密度などの仕様が一覧できる -What Is My Screen Size?",
+"description": "iPhoneやiPadのスクリーンサイズと解像度とピクセル密度っていくつだっけ？ GalaxyやPixelのスクリーンサイズと解像度とピクセル密度は？ もちろんそれぞれの公式サイトで探せば見つかりますが、けっこう手間です […]",
+"url": "https://coliss.com/articles/build-websites/operation/work/screen-sizes-and-resolutions-for-different-devices.html",
+"urlToImage": "https://coliss.com/wp-content/uploads-202601/2026021710-01@2x.png",
+"publishedAt": "2026-02-19T00:36:06Z",
+"content": "iPhoneiPad GalaxyPixel\r\nWhat Is My Screen Size?\r\nWhat Is My Screen Size?\r\nWhat Is My Screen Size?\r\n×1920×10801,9201,080207\r\n1PPIPPI\r\nView Details\r\niPhone 17 Pro\r\niPhone 17 Pro\r\niPhone, iPadGalaxy S, … [+278 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Getnews.jp"
+},
+"author": "Billboard JAPAN",
+"title": "テイラー・スウィフト、2025年も世界で最も売れたアーティストにIFPIが認定　Mrs. GREEN APPLEも13位に初登場",
+"description": "",
+"url": "https://getnews.jp/archives/3699344",
+"urlToImage": "",
+"publishedAt": "2026-02-19T06:40:00Z",
+"content": "IFPI2025\r\nIFPI\r\nIFPI 462014201920222023202420212020BTS\r\n2025Stray Kids\r\n20251012Billboard 200124,002,0002520153,482,000\r\nThe Fate of OpheliaHot 1001012Hot 100TOP12\r\n2024TOP2012Mrs. GREEN APPLE13\r\n202… [+179 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Fs.blog"
+},
+"author": "Vicky",
+"title": "[Outliers] Phil Knight: The Obsession That Built Nike",
+"description": "Phil Knight is the founder of Nike, the brand that reshaped sports and became one of the most powerful companies in the world. Public Release: February 24. Members have access now.Join us. What would you do if your bank, your supplier, and your government all…",
+"url": "https://fs.blog/knowledge-project-podcast/outliers-phil-knight/",
+"urlToImage": "https://fs.blog/wp-content/uploads/2026/02/Cover-Black-1024x1024.png",
+"publishedAt": "2026-02-19T10:30:00Z",
+"content": "Phil Knight is the founder of Nike, the brand that reshaped sports and became one of the most powerful companies in the world.\r\nWhat would you do if your bank, your supplier, and your government all … [+301 chars]"
+},
+{
+"source": {
+"id": "techradar",
+"name": "TechRadar"
+},
+"author": "Matt Bolton",
+"title": "These tiny, cheap keyring wireless earbuds have Apple Find My location support — they're an AirTag and noise-cancelling earbuds in one essential package",
+"description": "The ultimate modern accessory? Never lose your keys, never be without earbuds",
+"url": "https://www.techradar.com/audio/earbuds-airpods/these-tiny-cheap-keyring-wireless-earbuds-have-apple-find-my-location-support-theyre-an-airtag-and-noise-cancelling-earbuds-in-one-essential-package",
+"urlToImage": "https://cdn.mos.cms.futurecdn.net/BCgdgc8sAcNvZsejHJGHTe-2560-80.jpg",
+"publishedAt": "2026-02-19T04:00:00Z",
+"content": "<ul><li>JLab JBuds Mini ANC earbuds will launch with Apple Find My support</li><li>They're the \"world's smallest\" ANC buds, and come with a keyring</li><li>They'll launch in August 2026 for $39.99</l… [+3110 chars]"
+},
+{
+"source": {
+"id": "techradar",
+"name": "TechRadar"
+},
+"author": "paulo.n.hatton@gmail.com (Paul Hatton) , Paul Hatton",
+"title": "'Unlike anything you’ve ever seen before' I tested Acer's very weird AI-powered e-bike for a whole month",
+"description": "The ebii 20 is an e-bike from Acer, a brand better known for computing than cycling. We spent a month riding it.",
+"url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/acer-ebii-20-review",
+"urlToImage": "https://cdn.mos.cms.futurecdn.net/UBUo33uyUd7Pu2dZd9UBBh-2560-80.jpg",
+"publishedAt": "2026-02-19T00:00:00Z",
+"content": "Why you can trust TechRadar\r\nWe spend hours testing every product or service we review, so you can be sure you're buying the best. Find out more about how we test.Acer ebii 20: One-minute review\r\nEve… [+12219 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "ComputerBase"
+},
+"author": "Michael Schäfer",
+"title": "Google Chrome: Update schließt zwei gefähr­liche Sicher­heitslücken",
+"description": "Google hat eine neue Version von Chrome veröffentlicht, mit der die Entwickler zwei als hochriskant eingestufte Sicherheitslücken schließen. Nutzern wird dazu geraten, das korrigierte Update schnellstmöglich einzuspielen.",
+"url": "https://www.computerbase.de/news/apps/google-chrome-update-schliesst-zwei-gefaehrliche-sicherheitsluecken.96206/",
+"urlToImage": "https://pics.computerbase.de/1/2/1/4/0/3-9ad5357f4e7d8935/article-1280x720.853b4d96.jpg",
+"publishedAt": "2026-02-19T09:33:00Z",
+"content": "Google hat eine neue Version von Chrome veröffentlicht, mit der die Entwickler zwei als hochriskant eingestufte Sicherheitslücken schließen. Nutzern wird dazu geraten, das korrigierte Update schnells… [+2545 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Antyweb.pl"
+},
+"author": "Piotr Kurek",
+"title": "Masz te słuchawki? Uważaj, mogą być groźne",
+"description": "Słuchawki nosimy dziś dłużej niż kiedykolwiek. Rośnie liczba pytań o to, z jakich materiałów naprawdę powstają urządzenia, które tak ściśle przylegają do skóry i czy są dla nas bezpieczne.",
+"url": "https://antyweb.pl/masz-te-sluchawki-uwazaj-moga-byc-grozne",
+"urlToImage": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2022/11/szavpte7vr/sluchawki_unsplash.jpg",
+"publishedAt": "2026-02-19T09:30:03Z",
+"content": "Suchawki stay si tak samo wane, jak smartfony. Towarzysz nam w biurze, na ulicy, w komunikacji miejskiej, czy na treningu. Dlatego badanie w ramach projektu ToxFree LIFE for All, na który powouje si … [+2815 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Antyweb.pl"
+},
+"author": "Bartosz Gabiś",
+"title": "Google rozbija bank. Oto prezent dla miłośników robienia zdjęć",
+"description": "Google ma doskonałą wiadomość dla wszystkich miłośników robienia fotografii przy pomocy swoich smartfonów. Darmowy edytor jest teraz jeszcze lepszy.",
+"url": "https://antyweb.pl/google-rozbija-bank-oto-prezent-dla-milosnikow-robienia-zdjec",
+"urlToImage": "https://static.antyweb.pl/img/w_1250,h_550/wp-content/uploads/2026/01/Google-Msg.jpeg",
+"publishedAt": "2026-02-19T07:31:55Z",
+"content": "Snapseed nie jest now aplikacj, lecz w pewnym sensie... Jest. Wszystko dlatego, e po latach ignorowania jej egzystencji przez Google, dostaa w zeszym roku zupenie now aktualizacj, która wycigna edyto… [+3438 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Ilfattoquotidiano.it"
+},
+"author": "F. Q.",
+"title": "Infotainment evoluto e Adas di serie. La connettività di bordo firmata Sandero",
+"description": "Dacia ha deciso di venire incontro ai suoi fedelissimi clienti, sempre più carichi di aspettative e disposti a spendere qualcosa in più per avere ciò che cercano (la maggior parte degli ordini non riguarda affatto l’allestimento meno costoso), anche sul front…",
+"url": "https://www.ilfattoquotidiano.it/2026/02/19/infotainment-evoluto-e-adas-di-serie-la-connettivita-di-bordo-firmata-sandero/8284203/",
+"urlToImage": "https://st.ilfattoquotidiano.it/wp-content/uploads/2026/02/08/b21d840f19808669a89128313215bb6b-l.jpg",
+"publishedAt": "2026-02-19T08:00:41Z",
+"content": "Dacia ha deciso di venire incontro ai suoi fedelissimi clienti, sempre più carichi di aspettative e disposti a spendere qualcosa in più per avere ciò che cercano (la maggior parte degli ordini non ri… [+2372 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "3dnews.ru"
+},
+"author": null,
+"title": "M**a обрастает гаджетами — в этом году выйдут смарт-часы Malibu 2 с ИИ",
+"description": "Компания M**a Platforms планирует выпустить смарт-часы с функциями отслеживания состояния организма пользователя и инструментами на базе искусственного интеллекта позднее в этом году. В дополнение к этому гигант соцсетей намерен анонсировать обновлённую верси…",
+"url": "https://3dnews.ru/1137107/meta-obrastaet-gadgetami-v-etom-godu-viydut-smartchasi-malibu-2-s-ii",
+"urlToImage": "https://3dnews.ru/assets/external/illustrations/2026/02/19/1137107/89.jpg",
+"publishedAt": "2026-02-19T09:27:00Z",
+"content": "Meta Platforms - . - Meta Ray-Ban Display.\r\n: Meta\r\n, - , Phoenix. Meta, , 2027 , .\r\nMeta - 2022 , - . Malibu 2 , Apple, , - -. - Meta , Google, Garmin, Samsung Fitbit.\r\n- Malibu 2 AR- Meta Ray-Ban D… [+45 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "3dnews.ru"
+},
+"author": null,
+"title": "Новая статья: Обзор ноутбука HONOR MagicBook X16 2026: как раньше, только лучше",
+"description": "Произошло очередное обновление рабочей лошадки от HONOR — недорогой и относительно компактный, но с большим экраном и в крепком корпусе с полноразмерной клавиатурой. Теперь лэптоп комплектуется чипом Core Ultra 5 125H, а также аккумуляторной батареей повышенн…",
+"url": "https://3dnews.ru/1137013/obzor-honor-magicbook-x16-2026",
+"urlToImage": "https://3dnews.ru/assets/external/illustrations/2026/02/17/1137013/sm.cover.800.jpg",
+"publishedAt": "2026-02-19T06:00:00Z",
+"content": "HONOR MagicBook X16 2026 — , : , . , , SSD 60 ⋅.\r\nMagicBook X16 2026 14- Core Ultra 5 125H. CPU , Core 13- , HONOR . , 40 . — Intel Xe 7 .\r\n , 6 400 /, 16 , — 512 1 . o 2025 , 42 60 ⋅.\r\n<table><tr><t… [+6341 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "The Gadgeteer"
+},
+"author": "Rei Padla",
+"title": "This Smart Ring Pays You Crypto for Working Out",
+"description": "Most smart rings are content to sit on your finger, count steps, and call it a day. The CUDIS Sporty Series Ring isn’t most smart rings. It’s a 3-gram aerospace titanium wearable that tracks over 30 sports, connects you to licensed health specialists, and pay…",
+"url": "https://the-gadgeteer.com/2026/02/19/this-smart-ring-pays-you-crypto-for-working-out/",
+"urlToImage": "https://the-gadgeteer.com/wp-content/uploads/2026/02/CUDIS-Sporty-Series-Ring-Specs.jpeg",
+"publishedAt": "2026-02-19T11:00:00Z",
+"content": "If you buy something from a link in this article, we may earn a commission. Learn more\r\nMost smart rings are content to sit on your finger, count steps, and call it a day. The CUDIS Sporty Series Rin… [+4711 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "redmondpie.com"
+},
+"author": "Oliver Haslam",
+"title": "February Microsoft Sale: Save Big With Windows 11 Pro Starting At Only $12 – Great Offers On Office And More",
+"description": "Microsoft software runs on so many of the world's computers that it can sometimes be easy to take it for granted. But whether it's Windows or Office, there's a good chance that you use Microsoft software each and every day. Unfortunately, that software isn't …",
+"url": "https://www.redmondpie.com/february-microsoft-sale-save-big-with-windows-11-pro-starting-at-only-12-great-offers-on-office-and-more/",
+"urlToImage": "https://cdn.redmondpie.com/wp-content/uploads/2023/12/6a0bb0967c7448768e626f5cf5bb0d02_windows-11-2954544_tf3840x-scaled.jpg",
+"publishedAt": "2026-02-19T02:19:28Z",
+"content": "Microsoft software runs on so many of the world’s computers that it can sometimes be easy to take it for granted. But whether it’s Windows or Office, there’s a good chance that you use Microsoft soft… [+984 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Sspai.com"
+},
+"author": "少数派编辑部",
+"title": "新玩意 236｜少数派的编辑们最近买了啥？",
+"description": "从手机到手指机器人，少数派的编辑们又买了啥新玩意？查看全文",
+"url": "https://sspai.com/post/106451",
+"urlToImage": "https://rssfile.sspai.com/2026/2/18/article/d9548e56-b634-3778-2cc3-582ae6c4475c.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+"publishedAt": "2026-02-19T05:33:00Z",
+"content": "@Lotta\r\nOPPO Find X9\r\n OPPO Find X9 ColorOS \r\niOS iPhone 11 OV \r\n vivo X300 NCCC ColorOS ColorOS + 4000 Find X9\r\nOPPO Find X9 iPhone 15 iPhone 17 \r\n 3 Apple \r\n iPhone App AI \r\napp AI AI OPPO Find X9 … [+315 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Everything-everywhere.com"
+},
+"author": "Gary Arndt",
+"title": "The Battle of Kasserine Pass",
+"description": "Podcast Transcript In February 1943, the United States Army saw its first major battle of World War II. They confronted the German Afrika Korps in the mountains of Tunisia at Kasserine Pass. It was, to put it bluntly, a disaster and one of the most humiliatin…",
+"url": "https://everything-everywhere.com/the-battle-of-kasserine-pass/",
+"urlToImage": "https://photos.smugmug.com/Other/n-hRFP2/Podcast-Images/i-vRWDbdn/0/MkDnLHTRV2VMCcSPhV8w39NkzrvhQPTtmJmkc7wS2/L/2054epart-L.jpg",
+"publishedAt": "2026-02-19T05:09:15Z",
+"content": "Subscribe Apple | Spotify | Amazon |iHeart Radio | Castbox | Podcast Republic | RSS | Patreon | Discord | Facebook | IMDB\r\nIn February 1943, the United States Army saw its first major battle of World… [+13796 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Spidersweb.pl"
+},
+"author": "Albert Żurek",
+"title": "iOS 27 ulepszy baterię. Starszy iPhone ci podziękuje",
+"description": "System iOS 27 przyniesie przydatną nowość, która ma zwiększyć wydajność baterii iPhone’ów. Podziękują szczególnie posiadacze kilkuletnich urządzeń.",
+"url": "https://spidersweb.pl/2026/02/ios-27-ulepszy-baterie-starszy-iphone-ci-podziekuje.html",
+"urlToImage": "https://cdn-sw.spidersweb.pl/2026/02/ios-27-bateria-ulepszenie.jpg",
+"publishedAt": "2026-02-19T05:20:00Z",
+"content": "Kolejna wersja systemu dla iPhoneów jest obecnie w fazie wczesnych prac. Wedug obecnych doniesie Apple jednak nie skupia si na dodawaniu nowych funkcji. Zamiast tego obra za priorytet usuwanie bdów o… [+1956 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Livedoor.biz"
+},
+"author": "sg3lqj86",
+"title": "【朗報】アップルがiPhone 18やMacBook J700に中国製メモリ採用と報道、DDR5価格が大暴落",
+"description": "1 ：ハイキック(庭)[US] Apple、iPhone 18で中国製メモリ（YMTC/CXMT）採用を検討か？サプライチェーン戦争の新たな局面https://xenospectrum.com/apple-explores-china-ymtc-cxmt-memory-iphone18/ 2026/02/18(水) 22:34:05.15 ID:dxGD45kO0",
+"url": "https://lifehack2ch.livedoor.biz/archives/51921498.html",
+"urlToImage": "https://livedoor.blogimg.jp/sg3lqj86/imgs/2/7/272a6265.jpg",
+"publishedAt": "2026-02-19T10:00:13Z",
+"content": "4 ()[US]4\r\n DDR5GIGASTONE 32GBx2 DDR5 4800MHz PC5-38400 CL40-40-40-77 1.1V SODIMM 262 ECC - \r\n2026/02/18() 22:36:49.82 ID:T91JaHkS06 ()[US]2026/02/18() 22:37:34.97 ID:fPE/mWLo013 ()[US]26DDR5 \r\n2026/… [+652 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Roomie.jp"
+},
+"author": "かいサポ（セール情報）",
+"title": "なくしたモノ、秒速発見！Apple認証×80dBで手元も世界も見逃さないトラッカー",
+"description": "※こちらは「かいサポ（お買いものサポーターチーム）」が編集・執筆した記事です。  Amazon（アマゾン）で毎日開催されているタイムセール。 本日2026年2月19日は、Appleの「探す」ネットワーク認証取得モデル。世界中のAppleデバイスのネットワークを活用して位置情報を確認できる、UGREEN（ユーグリーン）のスマートトラッカー「FineTrack Smart Finder」がお",
+"url": "https://www.roomie.jp/2026/02/1712822/",
+"urlToImage": "https://media.loom-app.com/roomie/dist/images/2026/02/RM-9.png?w=1200",
+"publishedAt": "2026-02-19T11:15:08Z",
+"content": "Amazon\r\n2026219AppleAppleUGREENFineTrack Smart Finder\r\nAppleUGREENFineTrack Smart Finder15\r\nUGREENFineTrack Smart FinderApple215\r\nAppleiPhoneiPadApple\r\n236x36x7mm70g\r\nApple2FineTrack Smart Finder\r\nUG… [+101 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Elespanol.com"
+},
+"author": "César Rebolledo",
+"title": "FREE FIRE MAX | Códigos de hoy jueves 19 de febrero de 2026 - Recompensas gratis",
+"description": "<!--cache-->Estos son todos los códigos gratis de Garena Free Fire MAX que podrás canjear hoy, jueves 19 de febrero de 2026. Consigue recompensas como skins, diamantes y mucho más.<!--aa--->El éxito para móviles Android e iOS, Garena Free Fire MAX, ha recibid…",
+"url": "https://vandal.elespanol.com/noticia/1350787510/free-fire-max-codigos-de-hoy-jueves-19-de-febrero-de-2026-recompensas-gratis/",
+"urlToImage": "https://media.vandal.net/ivandal/12/63/1200x630/2/2-2026/19/20262199232721_1.jpg",
+"publishedAt": "2026-02-19T08:23:00Z",
+"content": "El éxito para móviles Android e iOS, Garena Free Fire MAX, ha recibido nuevos códigos diarios para hoy jueves 19 de febrero de 2026.\r\nLos jugadores pueden canjear estos códigos para recibir recompens… [+3116 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Macitynet.it"
+},
+"author": "Mauro Notarianni",
+"title": "Garmin va a gonfie vele nel fitness, Apple fatica e medita",
+"description": "Garmin vola grazie al boom del fitness e degli abbonamenti, mentre Apple ancora medita alle prossime mosse nella sfida globale ai servizi premium per salute e benessere.\n- su macitynet.it Garmin va a gonfie vele nel fitness, Apple fatica e medita",
+"url": "https://www.macitynet.it/garmin-successo-servizi-salute/",
+"urlToImage": "https://www.macitynet.it/wp-content/uploads/2026/02/garminconnect.jpg",
+"publishedAt": "2026-02-19T08:29:50Z",
+"content": "Se Apple fatica molto a capire come trasformare Salute in un progetto che possa portare a qualche risultato di rilievo, tutto procede a gonfie vele per Garmin. La multinazionale che sviluppa tecnolog… [+4319 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Macitynet.it"
+},
+"author": "Pubblicità",
+"title": "Offerte Amazon 19 febbraio: Apple, Logitech, Dreame, TCL, Hisense, Xiaomi, Insta360, DJI",
+"description": "In sconto TV, elettrodomestici, aspirapolvere, mouse, monitor portatili, stampanti, droni, masterizzatori e non solo: le migliori offerte Amazon di oggi 19 febbraio\n- su macitynet.it Offerte Amazon 19 febbraio: Apple, Logitech, Dreame, TCL, Hisense, Xiaomi, I…",
+"url": "https://www.macitynet.it/?p=1456869",
+"urlToImage": "https://www.macitynet.it/wp-content/uploads/2018/04/amazonlista4.jpg",
+"publishedAt": "2026-02-19T07:59:51Z",
+"content": "Quelle che trovate elencate in questa pagina sono le offerte Amazon valide nel momento in cui scriviamo.\r\nSono ancora valide queste offerte:\r\n<ul><li>Apple, Beats, realme, Satechi, DJI, Belkin, SBS, … [+3713 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Internazionale.it"
+},
+"author": "Internazionale",
+"title": "Un algoritmo per amico",
+"description": "Alcune app riescono a costruire legami con gli esseri umani. E potrebbero modificare radicalmente le relazioni tra le persone Leggi",
+"url": "https://www.internazionale.it/magazine/2026/02/19/un-algoritmo-per-amico",
+"urlToImage": "https://media.internazionale.it/images/2026/02/18/335760-sd.jpg",
+"publishedAt": "2026-02-19T11:00:00Z",
+"content": "Gli uomini non sono altro che organismi unicellulari, così banali eppure sicuri di sé, dice Jiao, 22 anni. Questa ragazza cinese di Guangzhou non ha mai avuto una relazione sentimentale e non desider… [+10992 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Hwupgrade.it"
+},
+"author": null,
+"title": "Apple Watch SE 3 da 229, con cassa da 44mm a 245 e altre interessanti offerte per gli Apple Watch",
+"description": "Nuovo giro di sconti Amazon dedicato agli smartwatch Apple: sotto i riflettori c'è soprattutto Apple Watch SE 3, con la variante GPS+Cellular che scende a 329,49 e la GPS con cassa da 44mm a 245. In calo anche i prezzi dei Series 11, che nelle versioni GPS …",
+"url": "https://www.hwupgrade.it/news/apple/apple-watch-se-3-da-229-con-cassa-da-44mm-a-245-e-altre-interessanti-offerte-per-gli-apple-watch_150278.html",
+"urlToImage": "https://www.hwupgrade.it/i/n/applewatchse3_720.jpg",
+"publishedAt": "2026-02-19T08:57:01Z",
+"content": "Amazon torna a spingere sulle promozioni degli smartwatch di Apple, con ribassi che coinvolgono più modelli della gamma. Se in passato l'attenzione si concentrava quasi esclusivamente sulle versioni … [+2035 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Hwupgrade.it"
+},
+"author": null,
+"title": "iPad Pro, nessuna novità per il 2026: Apple non ha fretta",
+"description": "Apple non aggiornerà la gamma iPad Pro ne corso del 2026. L'azienda dovrebbe aspettare il 2027 e l'arrivo del chip M6 per tornare ad aggiornare i suoi tablet top di gamma con un refresh del chip e poche altre novità",
+"url": "https://www.hwupgrade.it/news/apple/ipad-pro-nessuna-novita-per-il-2026-apple-non-ha-fretta_150262.html",
+"urlToImage": "https://www.hwupgrade.it/i/n/ipad pro_720.jpg",
+"publishedAt": "2026-02-19T07:31:01Z",
+"content": "Apple ha in rampa di lancio diverse novità, con iPhone 17e e i nuovi entry level della gamma MacBook e iPad pronti a debuttare nel corso dell'evento di inizio marzo. Un nuovo report, però, anticipa l… [+1108 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Hwupgrade.it"
+},
+"author": null,
+"title": "Apple potrebbe affidarsi a memorie 'cinesi' per evitare l'aumento dei prezzi dei suoi prodotti",
+"description": "Apple potrebbe aggiungere all'elenco di fornitori due aziende cinesi, CXMT e YMTC, che potrebbero diventare nuovi fornitori di memorie. In questo modo, l'azienda di Cupertino potrebbe evitare di aumentare i prezzi dei suoi prodotti",
+"url": "https://www.hwupgrade.it/news/apple/apple-potrebbe-affidarsi-a-memorie-cinesi-per-evitare-l-aumento-dei-prezzi-dei-suoi-prodotti_150263.html",
+"urlToImage": "https://www.hwupgrade.it/i/n/Apple_speseADV_720_2_720 (1)_720.jpg",
+"publishedAt": "2026-02-19T08:01:01Z",
+"content": "Apple deve fare i conti con la crisi delle memorie e con un sostanziale incremento dei costi dei componenti che dovrebbe influenzare i prezzi dei prodotti dell'azienda di Cupertino già dal secondo se… [+1414 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "SamMobile"
+},
+"author": "Asif Iqbal Shaik",
+"title": "Apple’s AI glasses may have an edge over Samsung’s Galaxy Glasses",
+"description": "Samsung announced last year that it is working with fashion eyewear brands on AI glasses, and the company’s first Galaxy Glasses will likely launch later this year. Apple also appears to be developing similar smart glasses, and they may have an advantage over…",
+"url": "https://www.sammobile.com/news/apples-ai-glasses-edge-over-samsung-galaxy-glasses/",
+"urlToImage": "https://www.sammobile.com/wp-content/uploads/2025/05/Android-XR-Device-Types-Headsets-Glasses-Google-IO-2025-1200x675.jpg",
+"publishedAt": "2026-02-19T05:46:11Z",
+"content": "Samsung announced last year that it is working with fashion eyewear brands on AI glasses, and the companys first Galaxy Glasses will likely launch later this year. Apple also appears to be developing… [+1598 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Smhn.info"
+},
+"author": "會原",
+"title": "Appleが「AIウェアラブル端末」で攻勢か？スマートグラスにAIペンダントを開発、カメラ付きAirPodsは2026年内にも登場かも",
+"description": "Appleがスマートグラス、AIペンダント（ピン／ネックレス型）、カメラ搭載AirPodsという3種類のAIウェアラブルデバイスの開発を加速していると、Bloombergが2月17日に報じました。Tim Cook（ティム・クック）CEOも2月上旬の全社ミーティングで、AIによって...smhn.infoにアクセスすると、全文を読むことができます。",
+"url": "https://smhn.info/202602-apple-ai-2",
+"urlToImage": "",
+"publishedAt": "2026-02-19T03:00:58Z",
+"content": "AppleAIAirPods3AIBloomberg217\r\nTim CookCEO2AIiPhoneSiri\r\nMetaRay-BanN50Apple2026122027\r\n211\r\nSiri\r\niPhone2AISiri\r\niPhoneAppleiPhone\r\n2027\r\nAirPodsAI2026AI\r\n3SiriiOS 27SiriGoogleGeminiiOS 26.4SiriiOS … [+16 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "ZDNet France"
+},
+"author": "Guillaume Serries",
+"title": "ZDNET Morning 19/02/2026 : Plus d'un million de comptes bancaires ciblés, Carrefour mise sur l'IoT, Pixel 10a,...",
+"description": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+"url": "https://www.zdnet.fr/actualites/zdnet-morning-19-02-2026-plus-dun-million-de-comptes-bancaires-cibles-carrefour-mise-sur-liot-pixel-10a-490436.htm",
+"urlToImage": "https://www.zdnet.fr/wp-content/uploads/zdnet/2024/10/zdnet_1280.jpg",
+"publishedAt": "2026-02-19T08:52:30Z",
+"content": "Le ZDNET Morning c'est LE condensé de l'actu tech pour les pros tous les matins à 9h00 sur le site. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du… [+2704 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "MacGeneration"
+},
+"author": "Stéphane Moussie",
+"title": "Bon plan : le MacBook Pro M4 avec 1 To de stockage et 24 Go de RAM à 1 859 €",
+"description": "Un MacBook Pro 14\" bien doté est proposé à un prix intéressant à la Fnac en ce moment. Cet ordinateur équipé de la puce M4, de 24 Go de RAM et de 1 To de stockage est vendu 1 859 €. Il ne s’agit pas de la dernière génération en date, mais la puce M4 fait touj…",
+"url": "https://www.macg.co/mac/2026/02/bon-plan-le-macbook-pro-m4-avec-1-de-stockage-et-24-go-de-ram-1-859-eu-306895",
+"urlToImage": "https://cdn.mgig.fr/2026/02/mga-d1a19ebe-w375-w1500-w750_accroche.jpg",
+"publishedAt": "2026-02-19T09:54:02Z",
+"content": "Un MacBook Pro 14\" bien doté est proposé à un prix intéressant à la Fnac en ce moment. Cet ordinateur équipé de la puce M4, de 24 Go de RAM et de 1 To de stockage est vendu 1 859 . Il ne sagit pas de… [+1048 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "MacGeneration"
+},
+"author": "Christophe Laporte",
+"title": "MacBook « low-cost » : le point sur les couleurs, le prix et le nom",
+"description": "À chaque fois qu’Apple expédie un carton d’invitation, le rituel est immuable : on scrute, on zoome et on décortique le moindre pixel à la recherche d’un indice caché sur les nouveautés à venir.\n\nPour beaucoup, l’identité visuelle du prochain « Special Apple …",
+"url": "https://www.macg.co/mac/2026/02/macbook-low-cost-le-point-sur-les-couleurs-le-prix-et-le-nom-306889",
+"urlToImage": "https://cdn.mgig.fr/2026/02/mga-899e408b-w375-w1500-w750_accroche.jpg",
+"publishedAt": "2026-02-19T05:42:35Z",
+"content": "À chaque fois quApple expédie un carton dinvitation, le rituel est immuable : on scrute, on zoome et on décortique le moindre pixel à la recherche dun indice caché sur les nouveautés à venir.\r\nPour b… [+3518 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Expansion.com"
+},
+"author": "expansion.com",
+"title": "Cómo seguir ganando con las Bolsas en máximos, con Pablo García, de Divacons",
+"description": "Carmen Rosique, redactora de Mercados, entrevista a Pablo García, director general de Divacons AlphaValue, para conocer las apuestas de este inversor en 2026. Tecnológicas y...",
+"url": "https://www.expansion.com/podcasts/en-accion/2026/02/19/6996d7f4e5fdea93238b45a9.html",
+"urlToImage": "https://e01-phantom-expansion.uecdn.es/0e60d23f8c9f6c018a5f7c1f3f878d47/resize/1200/f/webp/assets/multimedia/imagenes/2025/03/11/17417056715104.jpg",
+"publishedAt": "2026-02-19T09:34:23Z",
+"content": "Tecnológicas y bancos son dos de los sectores que centran las apuestas para 2026 del experto.Carmen Rosique, redactora de Mercados, entrevista a Pablo García, director general de Divacons AlphaValue,… [+329 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Expansion.com"
+},
+"author": "Amaia Ormaetxea, Raquel Moreno",
+"title": "La Primera de Expansión sobre Santander, BBVA, Sociedades Limitadas, eBay, JPMorgan y Milei",
+"description": "Santander y BBVA entregan a sus cúpulas 20 millones en acciones y un millón de 'stock options'. Cerca de 40 banqueros, entre ellos los presidentes y los CEOs, reciben dos millones de acciones y casi 1,3 millones de opciones de compra como bonus generados entr…",
+"url": "https://www.expansion.com/podcasts/la-primera-de-expansion/2026/02/19/6996a74b468aeb3c1e8b45b5.html",
+"urlToImage": "https://e01-phantom-expansion.uecdn.es/93be284ad5f0ffe9ffc03a873166ca89/f/webp/assets/multimedia/imagenes/2026/02/19/17714799429261.jpg",
+"publishedAt": "2026-02-19T06:26:27Z",
+"content": "Santander y BBVA entregan a sus cúpulas 20 millones en acciones y un millón de 'stock options'. Cerca de 40 banqueros, entre ellos los presidentes y los CEOs, reciben dos millones de acciones y casi … [+1132 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Droider.ru"
+},
+"author": "Павел Ельцов",
+"title": "Apple зовёт прессу в Нью-Йорк — до 8 новинок за один день",
+"description": "Apple объявила «особый Apple Experience» в Нью-Йорке, Лондоне и Шанхае одновременно — 4 марта 2026 года в 9:00 по восточному времени. Это нетипично: обычно Apple проводит события в Купертино и стримит на весь мир. Три города — три потока, никакого публичного …",
+"url": "https://droider.ru/post/apple-zovyot-pressu-v-nyu-jork-do-8-novinok-za-odin-den-19-02-2026/",
+"urlToImage": "https://droider.ru/wp-content/uploads/2026/02/52b1e9df-e755-4c0d-a036-69115266cdd2.jpeg",
+"publishedAt": "2026-02-19T09:36:18Z",
+"content": "Apple « Apple Experience» -, 4 2026 9:00 . : Apple . , .\r\n iPhone 17e, MacBook Pro M5 Pro M5 Max, MacBook A18, iPad Air M4 iPad A18. iPhone 17e Dynamic Island , A19 , , MagSafe.\r\n, MacBook. Apple . ,… [+23 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Livedoor.jp"
+},
+"author": "itsoku",
+"title": "【朗報】Google、新スマホ「Pixel 10a」を発表。価格は499ドルから",
+"description": "1:それでも動く名無し  2026/02/19(木) 06:44:44.57 ID:+bF4b0rZ0  グーグル「Pixel 10a」登場　強くなった499ドルの基本スマホ    メモリは8GB、ストレージは128GBと256GBの2モデル展開。NFC、Bluetooth 6、Wi-Fi 6Eに対応し、バッテリー容量は5,100mAhで、通常30時間、ス",
+"url": "http://blog.livedoor.jp/itsoku/archives/63021342.html",
+"urlToImage": "https://livedoor.blogimg.jp/itsoku/imgs/7/b/7bda42ee-s.png",
+"publishedAt": "2026-02-19T05:10:54Z",
+"content": "1: 2026/02/19() 06:44:44.57 ID:+bF4b0rZ0\r\n Pixel 10a499 \r\n8GB128GB256GB2NFCBluetooth 6Wi-Fi 6E5,100mAh3012010W(Qi)GoogleTensor G4Titan M27 \r\nPixel 9aBluetoothASOS \r\nhttps://www.watch.impress.co.jp/do… [+1971 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "iphone-ticker.de › iPhone-News seit 2007"
+},
+"author": "Nicolas",
+"title": "CarPlay für KI-Assistenten: Apples Entwicklerleitfaden zeigt neue Kategorie",
+"description": "Mit iOS 26.4 erweitert Apple den Funktionsrahmen von CarPlay um eine neue App-Kategorie. Erstmals erlaubt das System sogenannte sprachbasierte Konversations-Apps. Details dazu finden sich im aktuellen „CarPlay Developer Guide“, den Apple im Februar veröffentl…",
+"url": "https://www.iphone-ticker.de/carplay-fuer-ki-assistenten-apples-entwicklerleitfaden-zeigt-neue-kategorie-273266/",
+"urlToImage": "https://images.iphone-ticker.de/wp-content/uploads/2026/02/carplay-ki.jpg",
+"publishedAt": "2026-02-19T11:27:14Z",
+"content": "Mit iOS 26.4 erweitert Apple den Funktionsrahmen von CarPlay um eine neue App-Kategorie. Erstmals erlaubt das System sogenannte sprachbasierte Konversations-Apps. Details dazu finden sich im aktuelle… [+1988 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "iphone-ticker.de › iPhone-News seit 2007"
+},
+"author": "Nicolas",
+"title": "CarPlay: So funktioniert die Videowiedergabe unter iOS 26.4",
+"description": "Dass Apple daran arbeitet, auch die Videowiedergabe in CarPlay zu ermöglichen ist bereits bekannt. Mit iOS 26.4, das derzeit als Entwickler-Beta verfügbar ist, zeigen sich erstmals konkrete Hinweise auf die neue Funktion. Die Nutzung ist dabei auf den Stillst…",
+"url": "https://www.iphone-ticker.de/carplay-so-funktioniert-die-videowiedergabe-unter-ios-26-4-273243/",
+"urlToImage": "https://images.iphone-ticker.de/wp-content/uploads/2024/04/apple-carplay-feature.jpg",
+"publishedAt": "2026-02-19T06:56:03Z",
+"content": "Dass Apple daran arbeitet, auch die Videowiedergabe in CarPlay zu ermöglichen ist bereits bekannt. Mit iOS 26.4, das derzeit als Entwickler-Beta verfügbar ist, zeigen sich erstmals konkrete Hinweise … [+2032 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "iphone-ticker.de › iPhone-News seit 2007"
+},
+"author": "Nicolas",
+"title": "girocard soll stärker in Apps und mobile Zahlungen eingebunden werden",
+"description": "Der bargeldlose Zahlungsverkehr in Deutschland entwickelt sich weiter in Richtung Smartphone und App. Aktuelle Zahlen zur girocard zeigen, dass kontaktloses Bezahlen und digitale Karten inzwischen den Alltag im Handel bestimmen. Gleichzeitig wächst die Rolle …",
+"url": "https://www.iphone-ticker.de/girocard-soll-staerker-in-apps-und-mobile-zahlungen-eingebunden-werden-273234/",
+"urlToImage": "https://images.iphone-ticker.de/wp-content/uploads/2025/03/girocard-feature.jpg",
+"publishedAt": "2026-02-19T05:52:12Z",
+"content": "Der bargeldlose Zahlungsverkehr in Deutschland entwickelt sich weiter in Richtung Smartphone und App. Aktuelle Zahlen zur girocard zeigen, dass kontaktloses Bezahlen und digitale Karten inzwischen de… [+2360 chars]"
+},
+{
+"source": {
+"id": "le-monde",
+"name": "Le Monde"
+},
+"author": "Le Monde avec AFP",
+"title": "Procès des réseaux sociaux : Mark Zuckerberg se défend d’avoir cherché à rendre Facebook et Instagram addictifs",
+"description": "Le PDG de Meta a toutefois reconnu qu’il n’avait pas été assez prompt à interdire aux enfants l’accès à ses plateformes.",
+"url": "https://www.lemonde.fr/pixels/article/2026/02/19/proces-des-reseaux-sociaux-mark-zuckerberg-se-defend-d-avoir-cherche-a-rendre-facebook-et-instagram-addictifs_6667326_4408996.html",
+"urlToImage": "https://img.lemde.fr/2026/02/19/50/0/4873/3248/1440/960/60/0/7500a57_ftp-1-vjijyf4uonr3-5226603-01-06.jpg",
+"publishedAt": "2026-02-19T03:30:52Z",
+"content": "Mark Zuckerberg, PDG de Meta, quitte la Cour supérieure de Los Angeles après avoir témoigné le 18 février 2026. WALLY SKALIJ / AFP\r\nLors de son audition mercredi 18 février devant un jury à Los Angel… [+5460 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Xatakahome.com"
+},
+"author": "Fran León",
+"title": "Electro Renove en Carrefour: liquidación de teles Samsung, TCL y otras marcas con cupón de regalo",
+"description": "¿Estás pensando en renovar la vieja tele de casa y no sabes por cuál modelo decantarte? Carrefour es una de esas tiendas en las que, últimamente, estamos encontrando muy buenas ofertas en televisores. \n<!-- BREAK 1 -->\nAhora, hasta el próximo 24 de febrero, t…",
+"url": "https://www.xatakahome.com/seleccion/electro-renove-carrefour-liquidacion-teles-samsung-tcl-otras-marcas-cupon-regalo",
+"urlToImage": "https://i.blogs.es/b51a9a/teles-carrefour-9-/1200_630.jpeg",
+"publishedAt": "2026-02-19T09:30:21Z",
+"content": "¿Estás pensando en renovar la vieja tele de casa y no sabes por cuál modelo decantarte? Carrefour es una de esas tiendas en las que, últimamente, estamos encontrando muy buenas ofertas en televisores… [+4168 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Ipadizate.com"
+},
+"author": "Ángel Roca",
+"title": "iOS 26.4 hace que CarPlay sea compatible con ChatGPT o Gemini",
+"description": "Apple lanzó hace solo unos días la primera beta de iOS 26.4, una actualización que estaba destinada a llegar con grandes mejoras para Siri, pero que finalmente se ha tenido que conformar con otros cambios menores. Y, entre uno de ellos, tenemos una nueva opci…",
+"url": "https://ipadizate.com/ios/ios-26-4-hace-que-carplay-sea-compatible-con-chatgpt-o-gemini",
+"urlToImage": "https://ipadizate.com/hero/2026/02/car-play.jpeg?width=1200",
+"publishedAt": "2026-02-19T10:36:26Z",
+"content": "CarPlay está a punto de mejorar con la IA de Gemini y ChatGPT\r\nApple lanzó hace solo unos días la primera beta de iOS 26.4, una actualización que estaba destinada a llegar con grandes mejoras para Si… [+2481 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Ilsoftware.it"
+},
+"author": "Riccardo Palermo",
+"title": "ChatGPT Health: OpenAI lancia il suo nuovo assistente sanitario",
+"description": "OpenAI lancia ChatGPT Health: uno spazio dedicato in ChatGPT per comprendere referti, con integrazione dati e valutazioni cliniche.",
+"url": "https://www.ilsoftware.it/chatgpt-health-openai-lancia-il-suo-nuovo-assistente-sanitario/",
+"urlToImage": "https://www.ilsoftware.it/app/uploads/2023/09/ricerca-medica-IA.jpg",
+"publishedAt": "2026-02-19T09:00:00Z",
+"content": "Nell ambito dellIntelligenza Artificiale applicata alla salute, ChatGPT Health si presenta come una delle innovazioni più discusse e attese dellanno.\r\nNon si tratta di una semplice funzione aggiuntiv… [+3155 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Just Jared"
+},
+"author": "Just Jared",
+"title": "Cameron Diaz Goes for Walk in a Park During Day Out in NYC",
+"description": "Cameron Diaz is stepping out for the day. The 53-year-old There’s Something About Mary actress checked her phone as she went for a walk around a park on Wednesday afternoon (February 18) in New York City. For her outing, Cameron went casual in a black puffer …",
+"url": "https://www.justjared.com/2026/02/19/cameron-diaz-goes-for-walk-in-a-park-during-day-out-in-nyc/",
+"urlToImage": "https://cdn01.justjared.com/wp-content/uploads/headlines/2026/02/cameron-park.jpg",
+"publishedAt": "2026-02-19T07:47:56Z",
+"content": "Cameron Diaz is stepping out for the day.\r\nThe 53-year-old There’s Something About Mary actress checked her phone as she went for a walk around a park on Wednesday afternoon (February 18) in New York… [+618 chars]"
+},
+{
+"source": {
+"id": null,
+"name": "Impress.co.jp"
+},
+"author": "AKIBA PC Hotline!編集部",
+"title": "買い回りでAppleギフトカードもお得！楽天市場お買い物マラソン",
+"description": "楽天市場では、2月23日（月）1:59までの期間限定で「お買い物マラソン」が開催中。",
+"url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2086996.html",
+"urlToImage": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2086/996/s1.jpg",
+"publishedAt": "2026-02-19T01:05:00Z",
+"content": "Copyright ©2018Impress Corporation. All rights reserved."
+}
+]
+}
